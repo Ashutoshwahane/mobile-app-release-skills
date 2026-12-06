@@ -6,6 +6,10 @@ Two reusable AI agent skills for releasing mobile apps:
 |---|---|---|
 | [`google-play-release`](skills/google-play-release/SKILL.md) | Google Play Console | Account and app record, AAB upload and replacement, store listing, App content and Data safety, testing tracks, in-app products and subscriptions, review, production rollout |
 | [`app-store-connect-release`](skills/app-store-connect-release/SKILL.md) | Apple App Store Connect | App record, signing and build upload, TestFlight, export compliance, in-app purchases and subscriptions, metadata, App Review, release |
+| [`store-rejection-prevention`](skills/store-rejection-prevention/SKILL.md) | Both stores | Pre-submission gate built from real rejections: privacy and Data safety accuracy, subscriptions and Restore Purchases, screenshots and third-party IP, account deletion, review notes, build-day mistakes. Ends in a CLEAR / BLOCKED verdict |
+| [`fastlane-release-automation`](skills/fastlane-release-automation/SKILL.md) | Both stores | Safe fastlane lanes: auto build numbers, signed IPA/AAB, TestFlight and Play internal upload without submitting, secrets kept out of git, common failures and fixes |
+
+**Recommended order for a new app:** `store-rejection-prevention` (gate) → `fastlane-release-automation` (build and upload) → `google-play-release` / `app-store-connect-release` (console work) → gate again before pressing submit.
 
 The skills are written for AI agents such as Claude Code. They also work as a human checklist: read either `SKILL.md` top to bottom and you have a release plan.
 

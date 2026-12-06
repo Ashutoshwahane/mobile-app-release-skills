@@ -1,0 +1,15 @@
+# Never commit secrets
+*.p8
+*.p12
+*.jks
+*.keystore
+*.mobileprovision
+keystore.properties
+accounts.env
+google-services.json
+GoogleService-Info.plist
+*service-account*.json
+.env
+.env.*
+fastlane/report.xml
+.DS_Store
